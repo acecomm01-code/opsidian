@@ -1,0 +1,68 @@
+{
+  "concepts": {
+    "Health": {
+      "frequency": 22,
+      "importance": "medium",
+      "posts": [
+        "Spring Valley Retirees: Deciding on Health Insurance in Spring Valley: A Straight-Talking Guide for Nevada Health Link vs Medicare Advantage",
+        "Nevada Medicaid Eligibility Seniors 2026: Income Limits",
+        "Dental Care for Seniors in Las Vegas Nevada 2026 Guide",
+        "Why Seniors Drive Uber After Retirement: Income and Mental Health Benefits",
+        "Medicare Advantage Plans in Las Vegas 2026: Best Options for Seniors"
+      ]
+    },
+    "Las Vegas": {
+      "frequency": 92,
+      "importance": "high",
+      "posts": [
+        "Spring Valley Retirees: Deciding on Health Insurance in Spring Valley: A Straight-Talking Guide for Nevada Health Link vs Medicare Advantage",
+        "Choosing between Summerlin vs Henderson for Las Vegas retirees: Lifestyle and tax guide",
+        "Nevada No State Income Tax: What Las Vegas Retirees Need to Know in 2026",
+        "Social Security Benefits for Las Vegas Retirees Over 65: Why Nevada Is Your Goldmine",
+        "How Much Money Can You Actually Make as a Senior Uber Driver in Las Vegas?"
+      ]
+    },
+    "Retirement": {
+      "frequency": 91,
+      "importance": "high",
+      "posts": [
+        "Spring Valley Retirees: Deciding on Health Insurance in Spring Valley: A Straight-Talking Guide for Nevada Health Link vs Medicare Advantage",
+        "Choosing between Summerlin vs Henderson for Las Vegas retirees: Lifestyle and tax guide",
+        "Simple Morning Habits for Seniors Over 60 to Boost Energy and Feel Better",
+        "Nevada No State Income Tax: What Las Vegas Retirees Need to Know in 2026",
+        "Social Security Benefits for Las Vegas Retirees Over 65: Why Nevada Is Your Goldmine"
+      ]
+    },
+    "Social Security": {
+      "frequency": 15,
+      "importance": "low",
+      "posts": [
+        "Social Security Benefits for Las Vegas Retirees Over 65: Why Nevada Is Your Goldmine",
+        "How Much Money Can You Actually Make as a Senior Uber Driver in Las Vegas?",
+        "How Las Vegas Seniors Can Work Part-Time Without Cutting Their Social Security in 2026",
+        "Nevada Tax Deductions for Seniors 2026: 5 Breaks to Claim",
+        "Why Seniors Drive Uber After Retirement: Income and Mental Health Benefits"
+      ]
+    },
+    "Senior Discount": {
+      "frequency": 2,
+      "importance": "low",
+      "posts": [
+        "Cheapest Grocery Stores in Las Vegas Ranked (Seniors Over 60 Guide)",
+        "Free Entertainment for Las Vegas Seniors Over 60: The Local's Guide"
+      ]
+    },
+    "Travel": {
+      "frequency": 5,
+      "importance": "low",
+      "posts": [
+        "Senior Travel Discounts at Las Vegas Airport Guide",
+        "Hoover Dam Tour for Seniors: Las Vegas Day Trip Guide",
+        "Zion Day Trip for Seniors from Las Vegas — Easy Access",
+        "Valley of Fire Day Trip for Seniors Near Las Vegas",
+        "Mob Museum Senior Discounts Las Vegas: Guide for 65+"
+      ]
+    }
+  },
+  "relationships": {}
+}

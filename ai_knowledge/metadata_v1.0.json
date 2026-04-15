@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "created": "2026-04-15",
+  "data_range": "2024-2026",
+  "categories": {
+    "1_LLM_Models_2000": {
+      "name": "LLM Models",
+      "count": 2000
+    },
+    "2_Agentic_AI_2000": {
+      "name": "Agentic AI",
+      "count": 2000
+    },
+    "3_Prompt_Engineering_1500": {
+      "name": "Prompt Engineering",
+      "count": 1500
+    },
+    "4_RAG_Data_Systems_1500": {
+      "name": "RAG & Data Systems",
+      "count": 1500
+    },
+    "5_Fine_Tuning_Models_1000": {
+      "name": "Fine-Tuning",
+      "count": 1000
+    },
+    "6_AI_Security_Ethics_1000": {
+      "name": "Security & Ethics",
+      "count": 1000
+    },
+    "7_Edge_OnDevice_AI_500": {
+      "name": "Edge AI",
+      "count": 500
+    },
+    "8_YouTube_AI_Content_500": {
+      "name": "YouTube AI",
+      "count": 500
+    }
+  }
+}
